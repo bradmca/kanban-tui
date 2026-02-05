@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+
+# SQLite
+*.db
+*.db-journal
+
+# VS Code / IDE
+.vscode/
+.idea/
+.cascade/
+
+# OS
+.DS_Store
+Thumbs.db
