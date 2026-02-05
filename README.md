@@ -14,12 +14,6 @@
 
 ---
 
-## 📺 Demo
-
-<p align="center">
-  <img src="assets/demo.gif" alt="Kanban TUI Demo">
-</p>
-
 *   **⚡ Blazing Fast**: Built with Python and [Textual](https://textual.textualize.io/) for a smooth, reactive TUI experience.
 *   **⌨️ Vim-Style Navigation**: Navigate your board with classic `h/j/k/l` keys.
 *   **🔍 Power Search**: Real-time filtering with support for `#tags`.
@@ -108,7 +102,4 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) and our
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-
-<p align="center">
-  Built with ❤️ for the Terminal Community
-</p>
+⭐ If this project helps you, please give it a star!
